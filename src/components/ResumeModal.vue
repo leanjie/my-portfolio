@@ -5,6 +5,7 @@ import {
   Download, 
   Printer, 
   Mail, 
+  Phone,
   MapPin, 
   Briefcase, 
   GraduationCap, 
@@ -29,32 +30,46 @@ function handlePrint() {
 
 function handleDownloadSimulation() {
   isDownloaded.value = true;
-  // Trigger text blob or print preview
-  const resumeText = `LEANJIE D. BELTRAN
-Senior Full-Stack Web Developer (9+ Years Experience)
-Email: ${DEVELOPER_PROFILE.email}
-Location: ${DEVELOPER_PROFILE.location}
+  const resumeText = `LEANJIE DEL ROSARIO BELTRAN
+Senior Programmer, Technical Lead & Project Manager (8+ Years Experience)
+Email: leanjiedelrosario@gmail.com
+Phone: 0998-482-5329
+Location: San Jose Del Monte City, Bulacan, Philippines
 
-SUMMARY:
-Results-driven Senior Full-Stack Programmer with 9 years of proven track record delivering mission-critical web applications for government agencies (DSWD), high-volume content management ecosystems for flagship consumer healthcare brands (PHCare, GynePro, Conzace, Neozep), and robust e-commerce solutions on Magento.
+PROFILE SUMMARY:
+Senior Programmer, Technical Lead, and Project Manager with over 8 years of experience building scalable web applications and backend systems. Experienced in leading cross-level engineering teams, driving Agile Scrum workflows, architecting RESTful APIs, and translating complex stakeholder requirements into actionable technical deliverables.
 
 CORE TECHNICAL SKILLS:
-- Frontend: VueJS (Vue 3, Pinia), NextJS, Tailwind CSS, JavaScript (ES6+), Bootstrap, HTML5
-- Backend: PHP (Laravel, CodeIgniter), NodeJS, RESTful APIs, Microservices
-- Databases: MySQL, SQLite, Database Architecture & Index Optimization
-- E-Commerce: Magento (Adobe Commerce)
+- Backend Engineering: PHP (Laravel, CodeIgniter, Phalcon), Node.js, VB.NET, RESTful APIs
+- Frontend Architecture: Vue.js, Next.js, JavaScript, TypeScript, TailwindCSS, Bootstrap, jQuery, HTML5, CSS3
+- Databases: MySQL, SQLite, Firebase
+- E-Commerce & CMS: Magento 2, Joomla, WordPress
+- Low-Code: FlutterFlow, AppSheet
+- DevOps & Infrastructure: Docker, Jenkins (CI/CD), Linux, Git (Bitbucket, GitLab, GitKraken)
 
-REPRESENTATIVE EXPERIENCE:
-1. Senior Systems Developer | Department of Social Welfare and Development (DSWD)
-- Spearheaded web applications managing nationwide social welfare beneficiary records.
-- Designed granular RBAC security models, automated welfare calculation engines, and real-time analytical dashboards.
+WORK EXPERIENCE:
+1. Information Technology Officer I | Department of Social Welfare and Development (Nov. 2021 - Present)
+- Lead end-to-end development of web applications using Laravel, CodeIgniter, Vue.js, and React.js.
+- Architect scalable REST APIs and build mobile workflows using AppSheet and FlutterFlow.
+- Facilitate Agile Scrum ceremonies, manage sprint roadmaps, and author technical documentation (API specs, swimlanes, process flows).
 
-2. Lead Web Developer & CMS Architect | Unilab Consumer Brands (PHCare, GynePro, Conzace, Neozep)
-- Engineered scalable brand websites with custom CMS modules enabling rapid editorial updates.
-- Optimized performance for TV campaign traffic surges (15,000+ concurrent requests) with <1.2s page loads.
+2. Magento Developer | ArgoSquad Inc. (Nov. 2020 - July 2021)
+- Built custom Magento 2 modules, responsive themes, and optimized local/staging deployment pipelines.
 
-3. Senior E-Commerce Specialist | Enterprise Magento Retail
-- Developed custom Magento modules, checkout optimizations, and ERP inventory synchronization.
+3. Backend Developer | Think Support Services Inc. (Oct. 2019 - Nov. 2020)
+- Architected high-performance backend services, optimized database schemas/queries, and documented RESTful APIs.
+
+4. PHP Developer | Unilab Foundation Inc. (Oct. 2017 - March 2019)
+- Developed brand websites, built reusable PHP modules, and optimized Core Web Vitals / technical SEO (GTmetrix, PageSpeed Insights).
+
+KEY PROJECTS:
+- Special Committee on LGBTQIA+ Affairs System (DSWD) — Technical Lead & Full Stack Developer (Laravel, Vue.js, REST APIs, MySQL)
+- Crisis Intervention Management System API (DSWD) — Technical Lead & API Developer (Laravel, REST APIs, MySQL)
+- DSWD Academy System — Technical Lead & Full Stack Developer (Laravel, Next.js, REST APIs, MySQL)
+
+EDUCATION:
+Bachelor of Science in Computer Science (2013 - 2017)
+University of Caloocan City — Camarin, Caloocan City
 `;
 
   const blob = new Blob([resumeText], { type: 'text/plain;charset=utf-8' });
@@ -122,99 +137,160 @@ REPRESENTATIVE EXPERIENCE:
         <!-- Header Profile -->
         <div class="border-b border-slate-800 pb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div>
-            <h1 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">Leanjie D. Beltran</h1>
-            <p class="text-sm font-mono text-[#00e5c9] font-medium mt-1">Senior Full-Stack Programmer (9+ Years Experience)</p>
+            <h1 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">Leanjie Del Rosario Beltran</h1>
+            <p class="text-sm font-mono text-[#00e5c9] font-medium mt-1">Senior Programmer, Technical Lead &amp; Project Manager (8+ Years)</p>
           </div>
-          <div class="space-y-1 text-xs text-slate-400 font-mono">
+          <div class="space-y-1.5 text-xs text-slate-400 font-mono">
             <div class="flex items-center gap-2">
-              <Mail class="w-3.5 h-3.5 text-[#00e5c9]" />
-              <span>ldbeltran@dswd.gov.ph</span>
+              <Mail class="w-3.5 h-3.5 text-[#00e5c9] shrink-0" />
+              <span>leanjiedelrosario@gmail.com</span>
             </div>
             <div class="flex items-center gap-2">
-              <MapPin class="w-3.5 h-3.5 text-[#00e5c9]" />
-              <span>Philippines</span>
+              <Phone class="w-3.5 h-3.5 text-[#00e5c9] shrink-0" />
+              <span>0998-482-5329</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <MapPin class="w-3.5 h-3.5 text-[#00e5c9] shrink-0" />
+              <span>San Jose Del Monte City, Bulacan</span>
             </div>
           </div>
         </div>
 
+        <!-- Profile Summary -->
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider mb-2 text-[#00e5c9] font-mono">Profile Summary</h4>
+          <p class="text-xs text-slate-300 leading-relaxed bg-[#182330] p-4 rounded-xl border border-slate-800">
+            Senior Programmer, Technical Lead, and Project Manager with over 8 years of experience building scalable web applications and backend systems. Experienced in leading cross-level engineering teams, driving Agile Scrum workflows, architecting RESTful APIs, and translating complex stakeholder requirements into clear, actionable technical deliverables.
+          </p>
+        </div>
+
         <!-- Technical Skill Matrix -->
         <div>
-          <h4 class="text-xs font-bold text-white uppercase tracking-wider mb-2 text-[#00e5c9] font-mono">Technical Competencies</h4>
+          <h4 class="text-xs font-bold uppercase tracking-wider mb-2 text-[#00e5c9] font-mono">Technical Skills &amp; Tools</h4>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 p-4 bg-[#182330] rounded-xl border border-slate-800">
             <div>
-              <span class="text-slate-400 font-mono text-[11px] block mb-1">Frontend Engineering:</span>
-              <p class="text-slate-200 font-medium">VueJS, NextJS, Tailwind CSS, JavaScript (ES6+), Bootstrap, HTML5</p>
+              <span class="text-slate-400 font-mono text-[11px] block mb-1">Frontend Architecture:</span>
+              <p class="text-slate-200 font-medium">Vue.js, Next.js, JavaScript, TypeScript, TailwindCSS, Bootstrap, jQuery, HTML, CSS</p>
             </div>
             <div>
-              <span class="text-slate-400 font-mono text-[11px] block mb-1">Backend &amp; Architecture:</span>
-              <p class="text-slate-200 font-medium">PHP (Laravel, CodeIgniter), NodeJS, RESTful APIs</p>
+              <span class="text-slate-400 font-mono text-[11px] block mb-1">Backend Engineering:</span>
+              <p class="text-slate-200 font-medium">PHP (Laravel, CodeIgniter, Phalcon), Node.js, VB.NET, RESTful APIs</p>
             </div>
             <div>
-              <span class="text-slate-400 font-mono text-[11px] block mb-1">Databases:</span>
-              <p class="text-slate-200 font-medium">MySQL, SQLite (Relational Modeling, Index Tuning)</p>
+              <span class="text-slate-400 font-mono text-[11px] block mb-1">Databases &amp; Low-Code:</span>
+              <p class="text-slate-200 font-medium">MySQL, SQLite, Firebase, FlutterFlow, AppSheet</p>
             </div>
             <div>
-              <span class="text-slate-400 font-mono text-[11px] block mb-1">Platforms &amp; CMS:</span>
-              <p class="text-slate-200 font-medium">Magento E-Commerce, Custom Brand Content Management Systems</p>
+              <span class="text-slate-400 font-mono text-[11px] block mb-1">Platforms &amp; DevOps:</span>
+              <p class="text-slate-200 font-medium">Magento 2, WordPress, Joomla, Docker, Jenkins (CI/CD), Linux, Git</p>
             </div>
           </div>
         </div>
 
         <!-- Professional Experience Timeline -->
         <div>
-          <h4 class="text-xs font-bold text-white uppercase tracking-wider mb-3 text-[#00e5c9] font-mono">Work History &amp; Key Projects</h4>
+          <h4 class="text-xs font-bold uppercase tracking-wider mb-3 text-[#00e5c9] font-mono">Work Experience</h4>
           
           <div class="space-y-4">
             
             <!-- DSWD -->
             <div class="p-4 bg-[#151f2b] rounded-xl border border-slate-800">
               <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
-                <h5 class="text-sm font-bold text-white">Department of Social Welfare and Development (DSWD)</h5>
-                <span class="text-[11px] font-mono text-slate-400">Senior Systems Developer</span>
+                <div>
+                  <h5 class="text-sm font-bold text-white">Information Technology Officer I</h5>
+                  <span class="text-xs text-[#00e5c9] font-medium">Department of Social Welfare and Development (DSWD)</span>
+                </div>
+                <span class="text-[11px] font-mono text-slate-400">Nov. 2021 – Present</span>
               </div>
               <p class="text-xs text-slate-300 leading-relaxed">
-                Spearheaded public sector web systems handling over 3,000,000 beneficiary records. Built role-based access control (RBAC), automated welfare payout computation, real-time analytics dashboards, and SQLite-backed offline provincial survey synchronization with core MySQL servers.
+                Lead end-to-end development of web applications using Laravel, CodeIgniter, Vue.js, and React.js, alongside scalable REST APIs and AppSheet/FlutterFlow mobile workflows. Facilitate Agile Scrum ceremonies, manage sprint plans, present systems to top management, and author API specs, swimlanes, and process flows.
               </p>
             </div>
 
-            <!-- Unilab Brand CMS -->
+            <!-- ArgoSquad -->
             <div class="p-4 bg-[#151f2b] rounded-xl border border-slate-800">
               <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
-                <h5 class="text-sm font-bold text-white">Brand Websites &amp; Content Management (PHCare, GynePro, Conzace, Neozep)</h5>
-                <span class="text-[11px] font-mono text-slate-400">Lead Full-Stack Web Developer</span>
+                <div>
+                  <h5 class="text-sm font-bold text-white">Magento Developer</h5>
+                  <span class="text-xs text-[#00e5c9] font-medium">ArgoSquad Inc.</span>
+                </div>
+                <span class="text-[11px] font-mono text-slate-400">Nov. 2020 – July 2021</span>
               </div>
               <p class="text-xs text-slate-300 leading-relaxed">
-                Engineered high-throughput brand portals and custom CMS workflows for leading pharmaceutical products under Unilab. Integrated campaign builders, medical symptom guides, store locators, and hardened database queries to seamlessly support peak national advertising surges.
+                Built and integrated custom Magento 2 modules and responsive themes. Configured and maintained local and staging deployment pipelines while debugging core overrides and extension conflicts within Agile sprints.
               </p>
             </div>
 
-            <!-- Magento -->
+            <!-- Think Support Services -->
             <div class="p-4 bg-[#151f2b] rounded-xl border border-slate-800">
               <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
-                <h5 class="text-sm font-bold text-white">Enterprise E-Commerce on Magento</h5>
-                <span class="text-[11px] font-mono text-slate-400">Senior E-Commerce Engineer</span>
+                <div>
+                  <h5 class="text-sm font-bold text-white">Backend Developer</h5>
+                  <span class="text-xs text-[#00e5c9] font-medium">Think Support Services Inc.</span>
+                </div>
+                <span class="text-[11px] font-mono text-slate-400">Oct. 2019 – Nov. 2020</span>
               </div>
               <p class="text-xs text-slate-300 leading-relaxed">
-                Built complex catalog extensions, dynamic multi-tier pricing, courier dispatch calculations, and payment gateway connectors. Enhanced catalog query latency via Redis caching and optimized MySQL index structures.
+                Architected and maintained high-performance backend services and documented secure RESTful APIs. Optimized database schemas and queries for low latency, partnered with UI/UX teams on frontend integration, and presented live workflows to stakeholders.
+              </p>
+            </div>
+
+            <!-- Unilab Foundation -->
+            <div class="p-4 bg-[#151f2b] rounded-xl border border-slate-800">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
+                <div>
+                  <h5 class="text-sm font-bold text-white">PHP Developer</h5>
+                  <span class="text-xs text-[#00e5c9] font-medium">Unilab Foundation Inc.</span>
+                </div>
+                <span class="text-[11px] font-mono text-slate-400">Oct. 2017 – March 2019</span>
+              </div>
+              <p class="text-xs text-slate-300 leading-relaxed">
+                Designed and developed responsive brand websites and reusable PHP modules. Audited site performance using GTmetrix and PageSpeed Insights to resolve bottlenecks, improve loading speeds, and strengthen technical SEO.
               </p>
             </div>
 
           </div>
         </div>
 
-        <!-- Education & Credentials -->
+        <!-- Key DSWD Systems -->
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider mb-3 text-[#00e5c9] font-mono">Key DSWD Platforms Led</h4>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div class="p-3.5 bg-[#182330] rounded-xl border border-slate-800">
+              <h5 class="text-xs font-bold text-white mb-1">Crisis Intervention Management System API</h5>
+              <p class="text-[11px] font-mono text-[#00e5c9] mb-1.5">Technical Lead &amp; API Developer</p>
+              <p class="text-[11px] text-slate-400">Laravel, REST APIs, MySQL</p>
+            </div>
+            <div class="p-3.5 bg-[#182330] rounded-xl border border-slate-800">
+              <h5 class="text-xs font-bold text-white mb-1">DSWD Academy System</h5>
+              <p class="text-[11px] font-mono text-[#00e5c9] mb-1.5">Technical Lead &amp; Full Stack</p>
+              <p class="text-[11px] text-slate-400">Laravel, Next.js, REST APIs, MySQL</p>
+            </div>
+            <div class="p-3.5 bg-[#182330] rounded-xl border border-slate-800">
+              <h5 class="text-xs font-bold text-white mb-1">Special Committee on LGBTQIA+ Affairs</h5>
+              <p class="text-[11px] font-mono text-[#00e5c9] mb-1.5">Technical Lead &amp; Full Stack</p>
+              <p class="text-[11px] text-slate-400">Laravel, Vue.js, REST APIs, MySQL</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education -->
         <div class="border-t border-slate-800 pt-4">
-          <h4 class="text-xs font-bold text-white uppercase tracking-wider mb-2 text-[#00e5c9] font-mono">Education &amp; Professional Philosophy</h4>
-          <p class="text-xs text-slate-300">
-            Bachelor of Science in Information Technology / Computer Science · 9 Years of Continuous Production Engineering · Passionate about clean code, robust software architecture, and lifelong learning.
-          </p>
+          <h4 class="text-xs font-bold uppercase tracking-wider mb-2 text-[#00e5c9] font-mono">Educational Background</h4>
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 text-xs text-slate-300">
+            <div>
+              <p class="font-bold text-white">Bachelor of Science in Computer Science</p>
+              <p class="text-slate-400">University of Caloocan City — Camarin, Caloocan City</p>
+            </div>
+            <span class="font-mono text-[11px] text-slate-400">2013 – 2017</span>
+          </div>
         </div>
 
       </div>
 
       <!-- CV Footer -->
       <div class="p-4 bg-[#101721] border-t border-slate-800 flex items-center justify-between text-xs text-slate-400">
-        <span>Verified Portfolio of Leanjie D. Beltran</span>
+        <span>Verified Portfolio of Leanjie Del Rosario Beltran</span>
         <button 
           @click="emit('close')"
           class="text-[#00e5c9] hover:underline font-semibold cursor-pointer"
