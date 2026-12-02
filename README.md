@@ -1,20 +1,17 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Leanjie Beltran — Developer Portfolio
 
-# Run and deploy your AI Studio app
+Personal portfolio website showcasing my software development projects, technical skills, and work experience.
 
-This contains everything you need to run your app locally.
+🔗 **Live Demo:** [my-portfolio-ecru-tau-42.vercel.app](https://my-portfolio-ecru-tau-42.vercel.app/)
 
-View your app in AI Studio: https://ai.studio/apps/9715ac18-d2dc-4388-9201-0130832ab6a7
+## Tech Stack
 
-## Run Locally
+- **Frontend:** Vue, TypeScript, Vite, Tailwind CSS
+- **Deployment:** Vercel
 
-**Prerequisites:**  Node.js
+## Getting Started
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/leanjie/my-portfolio.git
+   cd my-portfolio
