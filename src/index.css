@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #121822;
+    color: #e2e8f0;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0e141c;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00e5c9;
+}
+
+/* Topographical & Code Background Pattern */
+.topo-pattern {
+  background-image: radial-gradient(rgba(0, 229, 201, 0.05) 1px, transparent 1px),
+                    radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 32px 32px;
+  background-position: 0 0, 16px 16px;
+}
+
+.circuit-grid {
+  background-image: linear-gradient(to right, rgba(0, 229, 201, 0.03) 1px, transparent 1px),
+                    linear-gradient(to bottom, rgba(0, 229, 201, 0.03) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Glow effects matching reference design */
+.cyan-glow {
+  box-shadow: 0 0 25px -4px rgba(0, 229, 201, 0.25);
+}
+
+.cyan-border-glow {
+  border-color: #00e5c9;
+  box-shadow: 0 0 16px rgba(0, 229, 201, 0.2);
+}
